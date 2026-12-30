@@ -17,4 +17,5 @@ jobs:
           python3 -m py_compile bridge.py
           python3 -m json.tool mcp.json > /dev/null
           python3 -m pip install pip-audit
-          python3 -m pip_audit --disable-pip -r requirements.txt --no-deps
+          python3 -m pip_audit -r requirements.txt
+
