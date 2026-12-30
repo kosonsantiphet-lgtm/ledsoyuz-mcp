@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ledsoyuz": {
+      "httpUrl": "https://mcp.ledsoyuz.ru/proposals/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LEDSOYUZ_KEY}"
+      }
+    }
+  }
+}

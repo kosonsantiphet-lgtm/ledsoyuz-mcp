@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "ledsoyuz": {
+      "type": "streamable-http",
+      "url": "https://mcp.ledsoyuz.ru/proposals/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.ledsoyuz.ru/authorize",
+            "tokenUrl": "https://mcp.ledsoyuz.ru/token",
+            "registrationUrl": "https://mcp.ledsoyuz.ru/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

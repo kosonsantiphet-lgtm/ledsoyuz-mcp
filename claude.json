@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ledsoyuz": {
+      "type": "http",
+      "url": "https://mcp.ledsoyuz.ru/proposals/mcp"
+    }
+  }
+}

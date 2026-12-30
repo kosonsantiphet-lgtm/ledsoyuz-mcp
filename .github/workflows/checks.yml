@@ -1,0 +1,20 @@
+name: Connector checks
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "30 4 * * 1"
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m py_compile bridge.py
+          python3 -m json.tool mcp.json > /dev/null
+          python3 -m pip install pip-audit
+          python3 -m pip_audit --disable-pip -r requirements.txt --no-deps
